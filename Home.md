@@ -1,6 +1,5 @@
 Open Translation Engine (OTE)
 ===
-[//]: # ( Open Translation Engine - About Page (markdown) - v0.0.8 )
 The OTE is a **translation dictionary** manager for the web.
 
 The OTE is **open source**.  OTE source code is dual licensed under the
@@ -10,13 +9,9 @@ at your choosing.
 The OTE is **open content**. OTE translations are licened under the
 **Creative Commons Attribution-Share Alike license**, or similar.
 
-The OTE is under development.  This is version 1.0.0-dev, built with the [Attogram Framework](https://github.com/attogram/attogram)
-
-
-
 [![OTE Homepage](https://raw.githubusercontent.com/attogram/ote-docs/master/screenshots/OTE.homepage.small.png "OTE Homepage")](https://raw.githubusercontent.com/attogram/ote-docs/master/screenshots/OTE.homepage.png)
 
-* This is OTE v1.0.0-dev*, built as an [Attogram Framework](https://github.com/attogram/attogram) module.
+* This is OTE v1.0.0-dev.*, built as an [Attogram Framework](https://github.com/attogram/attogram) module.
 
 * @GitHub [https://github.com/attogram/ote](https://github.com/attogram/ote)
 * Download latest version:  https://github.com/attogram/ote/archive/master.zip
