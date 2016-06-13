@@ -25,7 +25,6 @@ Install
 
 Misc
 ===
-* For the "old" stable OTE v0.9.9.*, see https://github.com/attogram/ote/tree/v0.9.9
 
 * Search Page example
 
@@ -34,3 +33,5 @@ Misc
 * Words list example
 
 [![OTE Words list](https://raw.githubusercontent.com/attogram/ote-docs/master/screenshots/OTE.words.small.png "OTE Homepage")](https://raw.githubusercontent.com/attogram/ote-docs/master/screenshots/OTE.words.png)
+
+* For the "old" stable OTE v0.9.9.*, see https://github.com/attogram/ote/tree/v0.9.9
